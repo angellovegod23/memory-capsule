@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Capsule - Cápsula del Tiempo Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Memory Capsule</h1>
+            <p class="subtitle">Cápsula del Tiempo Digital Interactiva</p>
+        </header>
+        
+        <main class="main-content">
+            <section class="card">
+                <h2 class="section-title">Crear Nueva Cápsula</h2>
+                <form id="capsule-form">
+                    <div class="form-group">
+                        <label for="capsule-name">Nombre de la cápsula</label>
+                        <input type="text" id="capsule-name" placeholder="Ej: Recuerdos de graduación 2023" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="unlock-date">Fecha de desbloqueo</label>
+                        <input type="date" id="unlock-date" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Mensaje para el futuro</label>
+                        <textarea id="message" placeholder="Escribe tus esperanzas, sueños o predicciones para el futuro..."></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Subir fotos y videos</label>
+                        <div class="file-upload" id="media-upload">
+                            <i>📷</i>
+                            <p>Arrastra archivos aquí o haz clic para seleccionar</p>
+                            <input type="file" id="media-files" multiple accept="image/*,video/*" style="display: none;">
+                        </div>
+                        <div id="media-preview" class="preview-container"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Grabar audio</label>
+                        <div class="audio-recorder">
+                            <div class="record-btn" id="record-btn">
+                                <span>🎤</span>
+                            </div>
+                            <p id="recording-status">Presiona para grabar tu mensaje de audio</p>
+                            <audio id="audio-preview" controls style="display: none;"></audio>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-accent" id="create-capsule">Crear Cápsula</button>
+                </form>
+            </section>
+            
+            <section class="card">
+                <h2 class="section-title">Tus Cápsulas</h2>
+                <div class="capsule-list" id="capsule-list">
+                    <!-- Las cápsulas se cargarán aquí dinámicamente -->
+                </div>
+            </section>
+        </main>
+        
+        <footer>
+            <p>Memory Capsule - Cápsula del Tiempo Digital Interactiva</p>
+            <p>© 2023 - Todos los derechos reservados</p>
+        </footer>
+    </div>
+</body>
+</html>
